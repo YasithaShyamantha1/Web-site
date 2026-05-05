@@ -1,0 +1,244 @@
+.about {
+  padding-top: 72px;
+}
+
+.about-hero {
+  background-color: var(--black);
+  color: var(--white);
+  padding: 80px 0;
+  text-align: center;
+}
+
+.about-hero h1 {
+  font-size: 3rem;
+  margin-bottom: 16px;
+}
+
+.about-hero p {
+  font-size: 1.15rem;
+  color: var(--gray-light);
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+.team-section {
+  background-color: var(--white-soft);
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.team-card {
+  text-align: center;
+  padding: 32px 24px;
+}
+
+.member-avatar {
+  width: 100px;
+  height: 100px;
+  background: linear-gradient(135deg, var(--maroon) 0%, var(--maroon-dark) 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+}
+
+.member-avatar img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+}
+
+.member-avatar span {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--white);
+}
+
+.member-name {
+  font-size: 1.2rem;
+  color: var(--black);
+  margin-bottom: 4px;
+}
+
+.member-role {
+  display: block;
+  font-size: 0.9rem;
+  color: var(--maroon);
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+
+.member-bio {
+  font-size: 0.9rem;
+  color: var(--gray);
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.member-achievements {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.achievement-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.75rem;
+  padding: 4px 10px;
+  background-color: rgba(128, 0, 32, 0.1);
+  color: var(--maroon);
+  border-radius: 12px;
+}
+
+.member-links {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.member-links a {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--white-soft);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gray);
+  transition: all 0.3s ease;
+}
+
+.member-links a:hover {
+  background-color: var(--maroon);
+  color: var(--white);
+}
+
+.supervisors-section {
+  background-color: var(--white);
+}
+
+.supervisors-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+}
+
+.supervisor-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  padding: 32px;
+}
+
+.supervisor-avatar {
+  width: 80px;
+  height: 80px;
+  background-color: var(--black);
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.supervisor-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.supervisor-avatar span {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--white);
+}
+
+.supervisor-info h3 {
+  font-size: 1.3rem;
+  color: var(--black);
+  margin-bottom: 4px;
+}
+
+.supervisor-role {
+  display: block;
+  font-size: 0.95rem;
+  color: var(--maroon);
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.supervisor-dept {
+  font-size: 0.9rem;
+  color: var(--gray);
+  margin-bottom: 8px;
+}
+
+.supervisor-expertise {
+  font-size: 0.9rem;
+  color: var(--gray);
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
+.supervisor-expertise strong {
+  color: var(--black);
+}
+
+.supervisor-email {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.9rem;
+  color: var(--maroon);
+  transition: color 0.3s ease;
+}
+
+.supervisor-email:hover {
+  color: var(--maroon-dark);
+}
+
+@media (max-width: 1000px) {
+  .team-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .about-hero {
+    padding: 60px 0;
+  }
+
+  .about-hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .team-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .supervisors-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .supervisor-card {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+  }
+}

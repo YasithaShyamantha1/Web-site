@@ -1,0 +1,96 @@
+.domain {
+  padding-top: 72px;
+}
+
+.domain-hero {
+  background-color: var(--black);
+  color: var(--white);
+  padding: 80px 0;
+  text-align: center;
+}
+
+.domain-hero h1 {
+  font-size: 3rem;
+  margin-bottom: 16px;
+}
+
+.domain-hero p {
+  font-size: 1.15rem;
+  color: var(--gray-light);
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+.domain-content {
+  background-color: var(--white-soft);
+}
+
+.domain-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.domain-card {
+  padding: 40px;
+}
+
+.domain-card-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.domain-icon {
+  width: 56px;
+  height: 56px;
+  background-color: var(--maroon);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--white);
+  flex-shrink: 0;
+}
+
+.domain-card-header h2 {
+  font-size: 1.5rem;
+  color: var(--black);
+}
+
+.domain-card-content p {
+  color: var(--gray);
+  font-size: 1rem;
+  line-height: 1.8;
+  margin-bottom: 16px;
+  white-space: pre-line;
+}
+
+.domain-card-content p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+  .domain-hero {
+    padding: 60px 0;
+  }
+
+  .domain-hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .domain-card {
+    padding: 24px;
+  }
+
+  .domain-card-header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .domain-card-header h2 {
+    font-size: 1.3rem;
+  }
+}

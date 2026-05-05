@@ -1,0 +1,210 @@
+.presentations {
+  padding-top: 72px;
+}
+
+.presentations-hero {
+  background-color: var(--black);
+  color: var(--white);
+  padding: 80px 0;
+  text-align: center;
+}
+
+.presentations-hero h1 {
+  font-size: 3rem;
+  margin-bottom: 16px;
+}
+
+.presentations-hero p {
+  font-size: 1.15rem;
+  color: var(--gray-light);
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+.presentations-content {
+  background-color: var(--white-soft);
+}
+
+.presentations-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+}
+
+.presentation-card {
+  padding: 32px;
+}
+
+.presentation-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.presentation-icon {
+  width: 56px;
+  height: 56px;
+  background-color: var(--maroon);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--white);
+}
+
+.presentation-status {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  padding: 6px 12px;
+  border-radius: 16px;
+}
+
+.presentation-status.completed {
+  background-color: rgba(16, 185, 129, 0.1);
+  color: #10b981;
+}
+
+.presentation-status.upcoming {
+  background-color: rgba(128, 0, 32, 0.1);
+  color: var(--maroon);
+}
+
+.presentation-title {
+  font-size: 1.3rem;
+  color: var(--black);
+  margin-bottom: 12px;
+}
+
+.presentation-description {
+  font-size: 0.95rem;
+  color: var(--gray);
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.presentation-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 24px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--gray-light);
+}
+
+.presentation-meta span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.9rem;
+  color: var(--gray);
+}
+
+.presentation-meta svg {
+  color: var(--maroon);
+}
+
+.presentation-topics h4 {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--black);
+  margin-bottom: 12px;
+}
+
+.presentation-topics ul {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.presentation-topics li {
+  position: relative;
+  padding-left: 16px;
+  font-size: 0.9rem;
+  color: var(--gray);
+}
+
+.presentation-topics li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 5px;
+  height: 5px;
+  background-color: var(--maroon);
+  border-radius: 50%;
+}
+
+.presentation-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.pres-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex: 1;
+  padding: 12px 20px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.pres-btn.primary {
+  background-color: var(--maroon);
+  color: var(--white);
+}
+
+.pres-btn.primary:hover {
+  background-color: var(--maroon-dark);
+}
+
+.pres-btn.secondary {
+  background-color: transparent;
+  color: var(--maroon);
+  border: 1px solid var(--maroon);
+}
+
+.pres-btn.secondary:hover {
+  background-color: var(--maroon);
+  color: var(--white);
+}
+
+@media (max-width: 900px) {
+  .presentations-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .presentations-hero {
+    padding: 60px 0;
+  }
+
+  .presentations-hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .presentation-card {
+    padding: 24px;
+  }
+
+  .presentation-topics ul {
+    grid-template-columns: 1fr;
+  }
+
+  .presentation-actions {
+    flex-direction: column;
+  }
+}
